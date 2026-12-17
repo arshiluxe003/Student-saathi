@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notes Library | Student Saathi</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f4ff;
+  color: #292044;
+}
+
+header {
+  background: #6546a5;
+  color: white;
+  padding: 25px 8%;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  margin-top: 8px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #6546a5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.intro h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d7c9f0;
+  border-radius: 10px;
+  font-size: 16px;
+  margin: 20px 0 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #ddd2ef;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card .emoji {
+  font-size: 38px;
+}
+
+.card h3 {
+  margin: 15px 0 8px;
+}
+
+.card p {
+  color: #6e6680;
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #6546a5;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Student Saathi</h1>
+  <p>Your learning companion</p>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">← Back to Home</a>
+
+<div class="intro">
+  <h2>Notes Library 📖</h2>
+  <p>Find study materials and make learning easier.</p>
+</div>
+
+<input
+  type="text"
+  class="search"
+  id="search"
+  placeholder="Search your class or exam..."
+>
+
+<div class="grid" id="notesGrid">
+
+  <div class="card">
+    <div class="emoji">🎒</div>
+    <h3>Class 9 Notes</h3>
+    <p>Subject-wise study materials.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+  <div class="card">
+    <div class="emoji">📘</div>
+    <h3>Class 10 Notes</h3>
+    <p>Board preparation resources.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+  <div class="card">
+    <div class="emoji">📗</div>
+    <h3>Class 11 Notes</h3>
+    <p>Science, Commerce and Arts.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+  <div class="card">
+    <div class="emoji">🎓</div>
+    <h3>Class 12 Notes</h3>
+    <p>Board exam preparation.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+  <div class="card">
+    <div class="emoji">🏆</div>
+    <h3>SSC & Government Exams</h3>
+    <p>Competitive exam preparation.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+  <div class="card">
+    <div class="emoji">💻</div>
+    <h3>Computer & Skills</h3>
+    <p>Digital skills and programming.</p>
+    <a href="#">Explore Notes</a>
+  </div>
+
+</div>
+</div>
+
+<footer>
+  © 2026 Student Saathi | Learn • Grow • Succeed
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+
+search.addEventListener("input", function() {
+  const value = this.value.toLowerCase();
+
+  cards.forEach(card => {
+    card.style.display =
+      card.innerText.toLowerCase().includes(value)
+      ? "block" : "none";
+  });
+});
+</script>
+
+</body>
+</html>
