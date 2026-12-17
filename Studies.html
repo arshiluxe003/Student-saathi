@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studies | Student Saathi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8ff;
+    color: #30264b;
+    line-height: 1.6;
+}
+
+header {
+    background: #6043b5;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(135deg,#e9ddff,#f8e6f5);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #49318c;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.container h2 {
+    text-align: center;
+    color: #6043b5;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #6043b51a;
+}
+
+.card h3 {
+    color: #49318c;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #6043b5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.note {
+    background: #eee8fc;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+footer {
+    background: #30234f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">💜 Student Saathi</div>
+    <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+    <h1>📚 Studies & Learning</h1>
+    <p>
+        Learn better with free educational resources,
+        study materials and trusted learning platforms.
+    </p>
+</section>
+
+<section class="container">
+    <h2>School Students (Class 6–12)</h2>
+    <p class="intro">Free resources for school learning.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📖 NCERT Books</h3>
+            <p>Access official NCERT textbooks and learning material.</p>
+            <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">Explore Books →</a>
+        </div>
+
+        <div class="card">
+            <h3>📝 DIKSHA Learning</h3>
+            <p>Explore digital lessons and educational resources.</p>
+            <a href="https://diksha.gov.in/" target="_blank" rel="noopener">Start Learning →</a>
+        </div>
+
+        <div class="card">
+            <h3>🎥 SWAYAM PRABHA</h3>
+            <p>Access educational video lessons and learning programmes.</p>
+            <a href="https://swayamprabha.gov.in/" target="_blank" rel="noopener">Watch Lessons →</a>
+        </div>
+
+        <div class="card">
+            <h3>📚 ePathshala</h3>
+            <p>Find digital textbooks and educational resources.</p>
+            <a href="https://epathshala.nic.in/" target="_blank" rel="noopener">Visit ePathshala →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+    <h2>College Students</h2>
+    <p class="intro">Explore online courses and higher education resources.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎓 SWAYAM</h3>
+            <p>Explore online courses offered through the national platform.</p>
+            <a href="https://swayam.gov.in/" target="_blank" rel="noopener">Explore Courses →</a>
+        </div>
+
+        <div class="card">
+            <h3>📘 NPTEL</h3>
+            <p>Access engineering, science and technology courses.</p>
+            <a href="https://nptel.ac.in/" target="_blank" rel="noopener">Explore NPTEL →</a>
+        </div>
+
+        <div class="card">
+            <h3>📖 e-PG Pathshala</h3>
+            <p>Find postgraduate-level learning materials.</p>
+            <a href="https://epgp.inflibnet.ac.in/" target="_blank" rel="noopener">Explore Resources →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="container">
+    <h2>Competitive Exam Preparation</h2>
+    <p class="intro">Find official exam information and preparation resources.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏛️ UPSC</h3>
+            <p>Official notifications, syllabus and examination updates.</p>
+            <a href="https://upsc.gov.in/" target="_blank" rel="noopener">Visit UPSC →</a>
+        </div>
+
+        <div class="card">
+            <h3>📋 SSC</h3>
+            <p>Find SSC examination notifications and updates.</p>
+            <a href="https://ssc.gov.in/" target="_blank" rel="noopener">Visit SSC →</a>
+        </div>
+
+        <div class="card">
+            <h3>🎯 CUET</h3>
+            <p>Find CUET examination information and updates.</p>
+            <a href="https://exams.nta.ac.in/CUET-UG/" target="_blank" rel="noopener">Visit CUET →</a>
+        </div>
+
+    </div>
+
+    <div class="note">
+        <h3>💜 Keep Learning, Keep Growing!</h3>
+        <p>Always check the official website for the latest syllabus, dates and eligibility.</p>
+    </div>
+</section>
+
+<footer>
+    <h3>Student Saathi 💜</h3>
+    <p>Your Guide to a Better Future.</p>
+    <p><a href="index.html">Return to Home</a></p>
+    <p>Made for Students, with ❤️</p>
+</footer>
+
+</body>
+</html>
